@@ -24,7 +24,7 @@ Principle: Minimizing the error to some expected [[Supervised Learning#Outputs /
 
 [[Supervised Learning#Cost function / Objective function / Loss function|Objective Function]]: We assume minimizing a function representing an error in respect to some expected value is good enough for our estimation. This approach works but does most of the time not give satisfying results (because it is not very accurate). On the other hands it most of the time allows a closed-form solution which is very efficient computing wise.
 
-Definition: $\theta_{LS} = argmin_{\theta}\ \sum_i\ (y_i - f_{\theta}(x_i))$
+Definition: $\theta_{LS} = \arg \min_{\theta} \sum_i\ (y_i - f_{\theta}(x_i))$
 
 ### Maximum Likelihood (ML)
 
@@ -32,9 +32,9 @@ Maximizing the likelihood -> minimizing the loss (to 100% accuracy) by fitting t
 
 Principle: Minimizing a loss / delta to some expected [[Supervised Learning#Outputs / Targets|target]] $t_x$
 
-[[Supervised Learning#Cost function / Objective function / Loss function|Objective Function]]: Some "Likelihood" function (uses a [[Distributions|probability model]]). We first try to find out which [[Distributions|probabilistic distribution]] the data (training data) resembles to. Then we use this distribution and optimize it using an optimization algorithm. Using the a distribution to predict targets, will lead to some error. So in the end ML is just another way to minimize an error. But we do not start at the error, but with a probability model.
+[[Supervised Learning#Cost function / Objective function / Loss function|Objective Function]]: Some "Likelihood" function (uses a [[Distributions|probability model]]). We first try to find out which [[Distributions|probabilistic distribution]] the data (training data) resembles to. Then we use this distribution and optimize it using an optimization algorithm. Using the a distribution to predict targets, will lead to some error. So in the end Maximum Likelihood (ML) is just another way to minimize an error. But we do not start at the error, but with a probability model.
 
-Definition: $\theta_{ML} = argmax_{\theta}\ P(y | \theta)$
+Definition: $\theta_{ML} = \arg \max_{\theta} P(y | \theta)$
 
 ## Optimization
 
@@ -85,7 +85,7 @@ $$
 \theta_{k+1} = \theta_k - \alpha \cdot (y_i - \theta_k \cdot x_i) \cdot x_i, \alpha\ \text{the learning rate}, i\ \text{the current training sample}
 $$
 
-We see that $(y_i - \theta_k \cdot x_i) \cdot x_i$ is the equal to $\nabla (y_i - \theta_k \cdot x_i)^2$ with respect to $\theta_k$.
+We see that $(y_i - \theta_k \cdot x_i) \cdot x_i$ is equal to $\nabla (y_i - \theta_k \cdot x_i)^2$ with respect to $\theta_k$.
 
 ### Newton Method
 
@@ -102,9 +102,8 @@ We can use this step-function instead of [[#Gradient Descent]]. $L$ must be twic
 The estimation is the concrete result of an optimizer. In terms of machine learning this means the weights $\theta$ (parameters) of a model.
 
 A general definition of an estimation of $\theta$ can be given using
-
 $$
-\theta = argmin_{\theta}\ L(\theta_{k})
+\theta = \arg \min_{\theta}\ L(\theta_{k})
 $$
 $L$ is the loss function defined by the applying principle. The way to find the minimized arguments is defined by the chosen optimization algorithm. 
 

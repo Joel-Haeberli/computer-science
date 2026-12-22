@@ -1,5 +1,3 @@
-# Reinforcement Learning
-
 tags: #msc #jmsc #ml #reinforcement
 
 # Reinforcement Learning

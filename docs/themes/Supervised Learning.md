@@ -14,6 +14,10 @@ Supervised learning is the approach of training a predictor to predict a possibl
 
 When the *target* is continously distributed, we say that the learning problem is a *regression problem*. When the *target* is discretely distributed, the learning problem is called a *classification problem*.
 
+## Hypothesis Function
+
+The hypothesis function $h_\theta: \mathcal{X} \to \mathcal{Y}$ is the representation of a model we try to train. During training we try to find the parameters $\theta$ and $h$ is a hypothesis. When we finished the training and are satisfied with $h_\theta$ the hypothesis with the found $\theta$ becomes our model predicting an outcome $y \in \mathcal{Y}$ given some input $x \in \mathcal{X}$
+
 ## Inputs / Features
 
 The input-vector $\mathcal{X}$ to a learning problem defines all variables relevant to predict the future values.

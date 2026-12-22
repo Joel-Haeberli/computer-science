@@ -1,6 +1,6 @@
 tags: #msc #jmsc #ml #unsupervised
 
-# Estimate-Maximize (EM)
+# Expectation-Maximization (EM)
 
 links: [[1400 ML MOC|ML MOC]] - [[1000 MSC MOC|MSc MOC]] - [[themes/000 Index|Index]]
 

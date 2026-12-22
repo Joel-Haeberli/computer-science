@@ -6,7 +6,7 @@ links: [[1100 MATH MOC|Mathematics]] - [[1000 MSC MOC|MSc MOC]] - [[themes/000 I
 
 ---
 
-## Choosing the right model
+## Choosing the right distribution / model
 
 How do we now if a certain model meets our requirements for a given problem? We need to test the model and compare with others by using defined metrics. This page describes such metrics.
 

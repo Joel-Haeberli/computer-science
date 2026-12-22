@@ -31,6 +31,7 @@ Theory:
 - [x] SVM
 - [x] Naive Bayes
 - [x] Regularization
+- [ ] Deep Learning
 - [ ] Clustering
 	- [ ] K-Means
 	- [ ] Gaussian Mixture Models
@@ -38,7 +39,6 @@ Theory:
 - [ ] PCA
 - [ ] Markov Decision Processes
 - [ ] Bellman Equation
-- [ ] 
 
 # CCG
 
