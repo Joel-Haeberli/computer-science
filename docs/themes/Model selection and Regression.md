@@ -52,7 +52,7 @@ L(\theta) = \frac{1}{n} \sum_{i=1}^{n} (p_i - y_i)^2,
 \\ p_i = h_{\theta}(x), x \in X \text{ the predicted value}
 
 $$
-Mean Squared error.
+Also called **Mean Squared error**.
 
 ### Logistic Regression
 

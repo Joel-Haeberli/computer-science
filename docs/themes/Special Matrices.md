@@ -47,6 +47,33 @@ $$
 
 Notice that $x$ in the matrix is not a scalar but a vector $\vec{x}$ of all the inputs with $len(\vec{a}) = n$, $n$ the number of inputs to $f$. Calculating a Hessian matrix over an arbitrary function $f$ with $n$ variables is "simply" calculating all required second-order derivatives and arranging them correctly into the matrix. The Hessian $H$ is in the dimension $n \times n$ because the second-order derivative is created over all possible input pairs as depicted above.
 
+## Gram Matrix
+
+The Gram matrix contains the [[Vectors#Scalar Product / Dot Product / Inner Product|inner products]] of a set of vectors as its elements. 
+
+$$
+G_{ij} = \langle v_i, v_j \rangle \\v_i, v_j \in V \\ i,j = 1, ..., n
+$$
+
+$$
+V = {v_1, v_2, ..., v_n} \Rightarrow G = 
+\begin{pmatrix}
+\langle v_1, v_1 \rangle & ... & \langle v_1, v_n \rangle \\ 
+\vdots  &  & \vdots \\ 
+\langle v_n, v_1 \rangle & ... & \langle v_n, v_n \rangle \\ 
+\end{pmatrix} =
+\begin{pmatrix}
+v_1 \cdot v_1 & ... & v_1 \cdot v_n \\ 
+\vdots  &  & \vdots \\ 
+v_n \cdot v_1 & ... & v_n \cdot v_n \\ 
+\end{pmatrix}
+$$
+
+We know that the inner product $\langle a, b \rangle$ is equivalent / the same thing as the dot product $a \cdot b$. This means the elements are just pairwise dot products of a set of vectors $V$.
+
+A Gram matrix is always **positive semi-definite**. When all vector $v_i, v_j \in V$ are pairwise linearly independent, the Gram matrix is positive. Also every positive matrix $A$ *is* a Gram matrix.
+
+## Toeplitz Matrix
 
 ---
 links: [[1100 MATH MOC|Mathematics]] - [[1000 MSC MOC|MSc MOC]]  - [[themes/000 Index|Index]]

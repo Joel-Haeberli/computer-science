@@ -211,7 +211,7 @@ The normal distribution is also often called the Gauss-distribution.
 #### Definition $X \sim \mathcal{N}(\mu, \sigma^2)$
 
 $$
-f_X(x) = \frac{1}{\sigma \sqrt{2 \pi}}e^{\frac{(x-\mu)^2}{2 \sigma^2}}
+f_X(x) = \frac{1}{\sigma \sqrt{2 \pi}}e^{-\frac{(x-\mu)^2}{2 \sigma^2}}
 $$
 Reminding you of the [[#General|definition of a continuous distribution]]. The $\mu$ shifts the middle of the curve on the x axis, while $\sigma^2$ reduces or increases the maximum height of the curve (flattens the curve or makes it peakier). $\mu$ is also called the *mean* and $\sigma^2$ is called the covariance. 
 
@@ -236,7 +236,7 @@ The multivariate normal distribution is similar to the [[#Normal|normal distribu
 Be $\mu \in \mathbb{R}^d$ a mean vector and $\Sigma \in \mathbb{R}^{d \times d}$ symmetric positive definite covariance matrix:
 
 $$
-f_X(x) = \frac{1}{(2 \pi)^{\frac{d}{2}}|\Sigma|^{\frac{1}{2}}}exp(-\frac{1}{2}(x-\mu)^T \Sigma^{-1}(x-\mu) \\= \frac{1}{(2 \pi)^{\frac{d}{2}}|\Sigma|^{\frac{1}{2}}} e ^{-\frac{1}{2}(x-\mu)^T \Sigma^{-1}(x-\mu}
+f_X(x) = \frac{1}{(2 \pi)^{\frac{d}{2}}|\Sigma|^{\frac{1}{2}}}exp(-\frac{1}{2}(x-\mu)^T \Sigma^{-1}(x-\mu)) \\= \frac{1}{(2 \pi)^{\frac{d}{2}}|\Sigma|^{\frac{1}{2}}} e ^{-\frac{1}{2}(x-\mu)^T \Sigma^{-1}(x-\mu)}
 $$
 $|\Sigma| = det(\Sigma)$ be the [[Matrices#Determinant|determinant]].
 

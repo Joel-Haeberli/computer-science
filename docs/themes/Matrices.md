@@ -241,7 +241,7 @@ A matrix with $A \neq A^T$ is called anti-symmetrical.
 
 ## Fullrank Matrix
 
- A matrix $A$ has full rank if for all rows $i$ the vector $\vec{r_i} \in A$ is **not** zero.
+ A matrix $A$ has full rank if for all rows $i$ the vector $\vec{r_i} \in A$ is **not** zero and all variables (columns) are independent. This means we can reach a REF (Row-Echelon-Form) using the Gaussian elimination and each diagonal element is non-zero.
 
 ## Eigenvalue
 

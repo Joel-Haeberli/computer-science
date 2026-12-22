@@ -44,12 +44,12 @@ $$
 \end{aligned}
 $$
 
-### Scalar Product / Dot Product
+### Scalar Product / Dot Product / Inner Product
 
 Definition of the scalar/dot product of two vectors $\vec{a}, \vec{b} \in \mathbb{R}^n$:
 
 $$
-\vec{a} \cdot \vec{b} = a_1 b_1 + a_2 b_2 + ... + a_n b_n
+\vec{a} \cdot \vec{b} = a_1 b_1 + a_2 b_2 + ... + a_n b_n = \sum_{i=1}^{n} a_i b_i
 $$
 
 There is a geometric definition of this which is:
@@ -57,6 +57,13 @@ There is a geometric definition of this which is:
 $$
 \vec{a} \cdot \vec{b} = ||\vec{a}|| \cdot ||\vec{b}|| \cdot cos(\alpha)
 $$
+
+There is also a definition called the **inner product**, which relates to the dot product: Two vectors $\vec{a}, \vec{b} \in \mathbb{R}^n$ form an **inner product** denoted as:
+
+$$
+\vec{a} \cdot \vec{b} = \langle \vec{a}, \vec{b} \rangle
+$$
+
 
 The rules for the scalar product are as follows:
 $$
@@ -70,9 +77,9 @@ $$
 
 When the dot product $\vec{a} \cdot \vec{b} = 0$ it means that the vectors $\vec{a}, \vec{b}$ are orthogonal / perpendicular to each other.
 
-## Magnitude / Norm / Length of a vector $\vec{a}$
+## Magnitude / Norm  / Length of a vector $\vec{a}$
 
-$\|\mathbf{\vec{a}}\| := \sqrt{\sum_{i=1}^{n} a_i} = \sqrt{a_1^2 + a_2^2 +\ ... + a_n^2}$ 
+$\|\mathbf{\vec{a}}\| := \sqrt{\sum_{i=1}^{n} a_i^2} = \sqrt{a_1^2 + a_2^2 +\ ... + a_n^2}$ 
 
 ## Cross Product
 
