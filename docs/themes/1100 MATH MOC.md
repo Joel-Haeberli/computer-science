@@ -25,7 +25,7 @@ This section links to compilations of mathematical concepts which are relevant f
 - [[Special Functions]]
 - [[Derivatives]]
 - [[Integrations]]
-- [[Multivariable Functions]]
+- [[Multi Variable Functions]]
 - [[Notations]]
 
 ## Statistics & Probability

@@ -157,6 +157,14 @@ c_{ij} = a_{i1} b_{1j} + a_{i2} b_{2j} + ... + a_{in} b_{nj} = \sum_{k=1}^{n} a_
 $$
 This means to calculate the cell $c_{ij}$ we calculate the [[Vectors#Scalar Product / Dot Product|scalar product]] of the $i$-th row of $A$ with the $j$-th column of $B$.
 
+#### Hadamard Product / Elementwise Multiplication
+
+The Hadamard Product is defined for two matrices $A$ and $B$ with of the same dimensions $m \times n$ as elementwise multiplication as follows:
+
+$$
+c_{ij} = a_{ij} b_{ij} = \sum_{i = 1}^{m} \sum_{j=1}^{n} a_{ij} b_{ij}
+$$
+
 ## Inverse Matrix
 
 A matrix $A$ is called *invertible* or *regular* if there exists a matrix $B$ for which holds:
@@ -243,7 +251,7 @@ A matrix with $A \neq A^T$ is called anti-symmetrical.
 
  A matrix $A$ has full rank if for all rows $i$ the vector $\vec{r_i} \in A$ is **not** zero and all variables (columns) are independent. This means we can reach a REF (Row-Echelon-Form) using the Gaussian elimination and each diagonal element is non-zero.
 
-## Eigenvalue
+## Eigenvalues and Eigenvectors
 
 Be $f: V \to V$ a linear function. Any $\lambda \in \mathbb{R}$ is called a Eigenvalue of matrix $A \in \mathbb{R}^{(n \times n)}$, if there exists a $\vec{v} \in V$ with $\vec{v} \neq \vec{0}$ and $f(\vec{v}) = \lambda \vec{v} = A\vec{v}$. Each $\lambda$ is called a Eigenvalue and each $\vec{v}$ is called a Eigenvector (with respect to $\lambda$). According to the definition 0 can never be a Eigenvalue.
 

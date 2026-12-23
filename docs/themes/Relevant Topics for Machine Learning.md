@@ -16,7 +16,7 @@ links: [[1100 MATH MOC|Math MOC]] - [[1400 ML MOC|ML MOC]] - [[1000 MSC MOC|MSc 
 
 ### Deriving Multivariable Functions
 
-[[Multivariable Functions#Partial Derivative]]
+[[Multi Variable Functions#Partial Derivative]]
 
 ## Operations
 

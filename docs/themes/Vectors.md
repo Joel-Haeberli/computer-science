@@ -77,6 +77,32 @@ $$
 
 When the dot product $\vec{a} \cdot \vec{b} = 0$ it means that the vectors $\vec{a}, \vec{b}$ are orthogonal / perpendicular to each other.
 
+### Hadamard Product / Elementwise Multiplication
+
+The Hadamard Product of two vectors is the elementwise multiplication of two vectors:
+
+$$
+a \odot b = 
+\begin{pmatrix}
+a_1 \\
+\dots \\
+a_n
+\end{pmatrix}
+\odot
+\begin{pmatrix}
+b_1 \\
+\dots \\
+b_n
+\end{pmatrix}
+= 
+\begin{pmatrix}
+a_1 \cdot b_1 \\
+\dots \\
+a_n \cdot b_n
+\end{pmatrix}
+$$
+The Hadamard product of two vectors is a specialized form of the [[Matrices#Hadamard Product / Elementwise Multiplication|general definition for matrices]]
+
 ## Magnitude / Norm  / Length of a vector $\vec{a}$
 
 $\|\mathbf{\vec{a}}\| := \sqrt{\sum_{i=1}^{n} a_i^2} = \sqrt{a_1^2 + a_2^2 +\ ... + a_n^2}$ 
