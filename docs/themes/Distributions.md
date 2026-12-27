@@ -8,7 +8,7 @@ links: [[1100 MATH MOC|Mathematics]] - [[1000 MSC MOC|MSc MOC]] - [[themes/000 I
 
 ## General
 
-Each distribution is a [[Random Variables#Measure of Probability|mesaure of probability or a distribution of probability]]. The general definition of a **distribution functions** is
+Each distribution is a [[Random Variables#Measure of Probability|mesaure of probability or a distribution of probability]]. The general definition of a **distribution function** (also referred to as density function) is
 
 $$
 \begin{aligned}
@@ -105,6 +105,15 @@ $$
 $$
 Var(X) = \mathbb{E}[X^2] - \mathbb{E}[X]^2 = p - p^2 = p(1-p)
 $$
+
+### Multinoulli / Categorical
+
+Generalization of the [[Distributions#Bernoulli|Bernoulli Distribution]] allowing for $k$ possible labels (while Bernoulli is defined for two: $p$ and $p-1$).
+
+The distribution is given by the probabilities that a certain input $x_i$ belongs to a class $i = 1,...,k$ as follows:
+1. $p_i = P(X = i), i = 1,...,k$
+2. $\sum_i p_i = 1$
+3. $1 \geq p_i \geq 0$
 
 ### Binomial
 
@@ -207,7 +216,7 @@ $Var(X) = \frac{1}{\lambda^2}$
 
 ### Normal
 
-The normal distribution is also often called the Gauss-distribution.
+The normal distribution is also often called the Gaussian-distribution (de:Gaussverteilung).
 #### Definition $X \sim \mathcal{N}(\mu, \sigma^2)$
 
 $$

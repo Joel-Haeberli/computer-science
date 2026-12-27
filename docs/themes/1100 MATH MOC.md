@@ -19,6 +19,7 @@ This section links to compilations of mathematical concepts which are relevant f
 - [[Vectors]]
 - [[Matrices]]
 - [[Special Matrices]]
+- [[Decompositions]]
 ## Analysis
 
 - [[Functions]]

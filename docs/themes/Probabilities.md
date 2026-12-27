@@ -56,9 +56,9 @@ $$
 P (A | B):= \frac{P(A \cap B)}{P(B)}
 $$
 
-#### Multiplication of probabilities
+### Multiplication of probabilities
 
-Similar to the addition of probability, the multiplication of probabilities is defined as:
+The multiplication of probabilities (also called the chain rule of probabilities), the multiplication of probabilities is defined as:
 
 $$
 P(A \cap B) = P(B|A) \cdot P(A)
@@ -69,6 +69,9 @@ $$
 P(A_1 \cap ... \cap A_n) = P(A_1) \cdot P(A_2 | A_1) \cdot P(A_3 | A_1 \cap A_2) \cdot ... \cdot P(A_n | A_1 \cap ... \cap A_{n-1})
 $$
 
+### Joint Probabilities
+
+In case we want to model a **joint probability** $P(A, B)$, meaning we want to model the probability of the events $A$ and $B$ occurring together, the model is defined as follows: $$P(A, B) = P(A|B)P(B)$$
 ## Partition of probabilities
 
 We call a series $B_1, B_2, ... B_n \in \mathcal{A}$ a partition of the target set $\Omega$, when for the conditions $P(B_i) > 0$ and $B_i$ disjoint from $B_j$ for $i \neq j$ holds: $\Omega = B_1 \cup B_2 \cup ... \cup B_n$

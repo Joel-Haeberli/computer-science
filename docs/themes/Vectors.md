@@ -107,6 +107,8 @@ The Hadamard product of two vectors is a specialized form of the [[Matrices#Hada
 
 $\|\mathbf{\vec{a}}\| := \sqrt{\sum_{i=1}^{n} a_i^2} = \sqrt{a_1^2 + a_2^2 +\ ... + a_n^2}$ 
 
+The norm of a vector has various use-cases. One of the most important and often used interpretations is the norm as length - hence distance - of the vector $a \in \mathbb{R}^d$. So when $||a||$ depicts the length of $a$, then $||b-a||, a,b \in \mathbb{R}^d$ depicts the distance between $a$ and $b$ (looking at $a$ and $b$ as points in $\mathbb{R}^d$ represented as vectors).
+
 ## Cross Product
 
 $$

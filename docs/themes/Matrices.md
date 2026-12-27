@@ -235,6 +235,17 @@ a_{11} &  & & \\
 \\
 diag(A) = (a_{11}, a_{22}, ..., a_{nn})
 $$
+A matrix is called a **diagonal matrix**, when all entries outside of the diagonal are $0$. A diagonal matrix can therefore be described by the vector $diag(A)$.
+
+## Definiteness
+
+Matrices are sometimes called to be *positive definite (PD)* or *positive semi-definite (PSD)*. Here is why:
+
+- Definite: All elements of the matrix have a non-null value
+- Positive: Describes that elements are positive
+- Negative: Describes that elements are negative
+- Positive Definite (PD): All elements of the Matrix have a *positive* value
+- Positive Semi-Definite (PSD): All elements of the matrix are *either* $0$ or have a *positive* value.
 
 ## Symmetric Matrices
 
