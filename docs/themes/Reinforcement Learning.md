@@ -12,7 +12,7 @@ In contrast to [[Supervised Learning]] where we have either input *and* output a
 
 ## The Model
 
-Reinforcement Learning problems are usually modeled or formalised using [[Markov Decision Processes (MDP)]]. 
+Reinforcement Learning problems are usually modeled or formalised using [[Markov Decision Processes]]. 
 
 ## The No Model
 

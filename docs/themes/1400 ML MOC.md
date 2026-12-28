@@ -26,7 +26,7 @@ links: [[1000 MSC MOC|MSc MOC]] - [[themes/000 Index|Index]]
 	* [[Gaussian Mixture Models (GMM)]]
 	* [[Principal Component Analysis (PCA)]]
 * [[Reinforcement Learning]]
-	* [[Markov Decision Processes (MDP)]]
+	* [[Markov Decision Processes]]
 	* [[Model-Free Reinforcement Learning]]
 
 ---
